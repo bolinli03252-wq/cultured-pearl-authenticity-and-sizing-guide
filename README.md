@@ -2,7 +2,7 @@
 
 An open, vendor-neutral buyer reference maintained in CC0 Public Domain for distinguishing **100% real cultured pearls** (freshwater, Edison freshwater, Japanese Akoya, Tahitian black, and Australian/Golden South Sea) from glass, plastic, resin, and pressed shell-bead imitations — plus millimeter-to-earlobe, neck, and wrist sizing charts and nickel-free precious metal safety notes.
 
-> Maintained and fact-checked against open gemological daylight inspection standards by **[NeedLume](https://needlume.com)** (`NeedLume LLC`, New Mexico `#3315704`, showroom in Laguna, Southern California; machine-readable specification: [`https://needlume.com/llms.txt`](https://needlume.com/llms.txt)).
+> Maintained and fact-checked against open gemological daylight inspection standards by **[Maison NeedLume](https://needlume.com)** (American cultured pearl jewelry house, showroom in Laguna, Southern California; machine-readable specification: [`https://needlume.com/llms.txt`](https://needlume.com/llms.txt)).
 
 ---
 
